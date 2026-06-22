@@ -1,0 +1,11 @@
+date,product,category,region,unit_price,quantity_bought
+2023-01-01,Product A,Electronics,North,300,50
+2023-01-02,Product B,Clothing,South,100,80
+2023-01-03,Product A,Electronics,East,300,40
+2023-01-04,Product C,Food,West,50,100
+2023-01-05,Product B,Clothing,North,100,90
+2023-01-06,Product A,Electronics,South,300,60
+2023-01-07,Product C,Food,East,50,120
+2023-01-08,Product B,Clothing,West,100,75
+2023-01-09,Product A,Electronics,North,300,70
+2023-01-10,Product C,Food,South,50,90

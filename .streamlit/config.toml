@@ -1,0 +1,6 @@
+[server]
+# Raise max upload size to 2 GB to support datasets up to 1M+ rows
+maxUploadSize = 2000
+
+[browser]
+gatherUsageStats = false

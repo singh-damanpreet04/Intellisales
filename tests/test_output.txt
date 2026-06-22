@@ -1,0 +1,21 @@
+
+======================================================================
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Desktop\Intellisales\tests\test_real_datasets_light.py", line 98, in <module>
+    test_dataset(filepath, name, **kwargs)
+  File "C:\Users\ASUS\OneDrive\Desktop\Intellisales\tests\test_real_datasets_light.py", line 21, in test_dataset
+    print(f"\U0001f4c1 Testing: {name}")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4c1' in position 0: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Desktop\Intellisales\tests\test_real_datasets_light.py", line 100, in <module>
+    print(f"\n\u274c {name} FAILED: {str(e)}")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 2: character maps to <undefined>

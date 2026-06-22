@@ -1,0 +1,11 @@
+season,product,category,region,sales,marketing_spend
+Spring,Product A,Electronics,North,25000,5000
+Spring,Product B,Clothing,South,15000,3000
+Summer,Product A,Electronics,East,28000,6000
+Summer,Product C,Food,West,12000,2500
+Fall,Product B,Clothing,North,18000,4000
+Fall,Product A,Electronics,South,32000,7000
+Winter,Product C,Food,East,10000,2000
+Winter,Product B,Clothing,West,14000,3500
+Spring,Product A,Electronics,North,27000,5500
+Summer,Product C,Food,South,11000,2800
